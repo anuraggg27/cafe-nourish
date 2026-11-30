@@ -80,12 +80,19 @@ export default function FoodModal({ item, onClose }) {
           </button>
 
           {/* image */}
-          <div className="relative h-64 bg-[#EDE6D8] overflow-hidden rounded-t-3xl">
+          <div className="relative bg-[#EDE6D8] overflow-hidden rounded-t-3xl"
+            style={{ height: '260px', backgroundColor: item.category === 'Drinks' ? '#F7F5EF' : '#EDE6D8' }}>
             <img
               src={imgError ? fallback : item.image}
               alt={item.name}
               onError={() => setImgError(true)}
-              className="w-full h-full object-cover"
+              style={{
+                width: '100%',
+                height: '100%',
+                objectFit: item.category === 'Drinks' ? 'contain' : 'cover',
+                objectPosition: 'center center',
+                display: 'block',
+              }}
             />
             <span className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm
               text-[#26382C] text-xs font-medium px-3 py-1.5 rounded-full">

@@ -172,13 +172,21 @@ export default function FoodDetail() {
               initial={{ opacity: 0, scale: 0.97 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-              className="relative h-72 lg:h-auto min-h-[400px] bg-[#EDE6D8]"
+              className="relative lg:h-auto min-h-[400px] overflow-hidden"
+              style={{ backgroundColor: item.category === 'Drinks' ? '#F7F5EF' : '#EDE6D8' }}
             >
               <img
                 src={imgError ? fallback : item.image}
                 alt={item.name}
                 onError={() => setImgError(true)}
-                className="w-full h-full object-cover"
+                style={{
+                  width: '100%',
+                  height: '100%',
+                  minHeight: '400px',
+                  objectFit: item.category === 'Drinks' ? 'contain' : 'cover',
+                  objectPosition: 'center center',
+                  display: 'block',
+                }}
               />
               <span className="absolute top-5 left-5 bg-white/90 backdrop-blur-sm text-[#26382C] text-xs font-medium px-3 py-1.5 rounded-full">
                 {item.category}
