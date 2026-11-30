@@ -142,17 +142,16 @@ export default function Home() {
             className="relative">
             <div className="relative rounded-[2rem] overflow-hidden aspect-[4/5] max-w-md mx-auto shadow-2xl">
               <img
-                src="/images/rajma-rice-bowl.jpg"
-                alt="Rajma Rice Bowl — Café Nourish"
+                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&auto=format&fit=crop&q=90"
+                alt="Fresh salad bowl — Café Nourish"
                 className="w-full h-full object-cover"
-                style={{ objectPosition: 'center center' }}
               />
               {/* floating card */}
               <div className="absolute bottom-6 left-6 right-6 bg-white/90 backdrop-blur-md
                 rounded-2xl px-5 py-4 shadow-lg">
                 <p className="text-xs text-[#91A38E] font-semibold tracking-widest uppercase mb-1">Today's pick</p>
-                <p className="text-[#26382C] font-semibold text-sm">Rajma Rice Bowl</p>
-                <p className="text-[#707870] text-xs mt-0.5">Rajma · Rice · Seasonal vegetables — ₹149</p>
+                <p className="text-[#26382C] font-semibold text-sm">Salad Bowl</p>
+                <p className="text-[#707870] text-xs mt-0.5">Fresh vegetables · Herbs · Dressing — ₹129</p>
               </div>
             </div>
             <div className="absolute -z-10 top-8 -right-8 w-64 h-64 rounded-full bg-[#EDE6D8] opacity-60 blur-3xl" />
