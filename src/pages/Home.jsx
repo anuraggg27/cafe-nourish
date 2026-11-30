@@ -142,9 +142,10 @@ export default function Home() {
             className="relative">
             <div className="relative rounded-[2rem] overflow-hidden aspect-[4/5] max-w-md mx-auto shadow-2xl">
               <img
-                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&auto=format&fit=crop"
-                alt="Colourful grain bowl with vegetables"
+                src="/images/rajma-rice-bowl.jpg"
+                alt="Rajma Rice Bowl — Café Nourish"
                 className="w-full h-full object-cover"
+                style={{ objectPosition: 'center center' }}
               />
               {/* floating card */}
               <div className="absolute bottom-6 left-6 right-6 bg-white/90 backdrop-blur-md
